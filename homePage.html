@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="flexContainer">
+        <div class="banner">
+            <h1>Mon espace santé</h1>
+            <p>Avec vous, pour faire le point sur votre santé</p>
+        </div>
+
+        <div class="interparty">
+            <p>Information importante : L'IMC est un outil de dépistage général et non un diagnostic médical. Consultez un médecin pour une évaluation personnalisée de votre santé.</p>
+            <a href="suiviIMC.html"><button class="button">Suivre mon IMC</button></a>
+        </div>
+
+        <div class="result">
+            <p>Votre IMC actuel est : <span id="imcValue"></span></p>
+            <p>Mis à jour le : <span id="updateDate"></span></p>
+        </div>
+
+        <div class="imcCalculator">
+            <form id="IMCform">
+                <input type="number" id="weight" placeholder="Poids (kg)" required label="Poids">
+                <input type="number" id="height" placeholder="Taille (cm)" required label="Taille">
+                <button type="submit" class="button">Calculer mon IMC</button>
+            </form>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 Mon espace santé. Tous droits réservés.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    background-color: #EAEAEA;
+}
+
+.button{
+    background-color: #64BDB3;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Flexbox Styles */
+
+.flexContainer{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Banner Styles */
+
+.banner{
+    background-color: #64BDB3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 10vh;
+    margin-bottom: 5vh;
+}
+
+.banner h1{
+    text-align: center;
+}
+
+.banner p{
+    text-align: right;
+}
+
+/* Interparty Styles */
+
+.interparty{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding-bottom: 3vh;
+    align-items: center;
+    justify-items: center;
+}
+
+.interparty p{
+    font-style: italic;
+    font-weight: bold;
+    max-width: 80%;
+}
+
+.interparty button{
+    height: 50%;
+    max-width: 80%;
+}
+
+/* IMC Result Styles */
+
+.result{
+    background-color: #64BDB3;
+    margin-bottom: 10vh;
+    padding: 2vh;
+    margin: auto;
+}
+
+/* IMC Calculator Styles */
+
+.imcCalculator{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 3vh;
+    align-items: center;
+    margin: auto;   
+}
+
+#IMCform {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+/* Footer Styles */
+.footer{
+    background-color: #64BDB3;
+    padding: 3vh;
+    text-align: center;
+    margin-top: auto;
+}
