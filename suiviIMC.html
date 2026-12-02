@@ -1,23 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
-    <script src="script.js"></script>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Historique IMC - Mon coach santé</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="history.js" defer></script>
 </head>
+
 <body>
 
     <div class="flexContainer">
+
         <div class="banner">
-            <h1>Mon espace santé</h1>
+            <h1>Mon coach santé</h1>
             <p>Avec vous, pour faire le point sur votre santé</p>
         </div>
 
-        <div class="footer">
-            <p>© 2024 Mon espace santé. Tous droits réservés.</p>
+        <div class="interparty">
+
+            <p>
+                Consultez ici l'historique de vos calculs d'IMC.
+            </p>
+
+            <a href="homePage.html" class="button">
+                Retour à l'accueil
+            </a>
+
         </div>
-    
+
+        <div class="history">
+
+            <h2>Historique de mes IMC</h2>
+
+            <ul id="imcHistory"></ul>
+
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Mon coach santé. Tous droits réservés.</p>
+        </div>
+
+    </div>
+
 </body>
 </html>

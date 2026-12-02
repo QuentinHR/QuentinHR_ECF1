@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -6,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mon espace santé</title>
+    <title>Mon coach santé</title>
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -17,7 +16,7 @@
     <div class="flexContainer">
 
         <div class="banner">
-            <h1>Mon espace santé</h1>
+            <h1>Mon coach santé</h1>
             <p>Avec vous, pour faire le point sur votre santé</p>
         </div>
 
@@ -28,8 +27,8 @@
                 pour une évaluation personnalisée de votre santé.
             </p>
 
-            <a href="suiviIMC.html">
-                <button class="button">Suivre mon IMC</button>
+            <a href="suiviIMC.html" class="button">
+                Suivre mon IMC
             </a>
         </div>
 
@@ -42,6 +41,11 @@
             <p>
                 Mis à jour le :
                 <span id="updateDate"></span>
+            </p>
+
+            <p>
+                Par rapport à votre dernier IMC : 
+                <span id="imcDifference"></span>
             </p>
         </div>
 
@@ -67,7 +71,7 @@
                     min="0.01"
                 >
 
-                <button type="submit" class="button" id="imcCalculator">
+                <button type="submit" class="button">
                     Calculer mon IMC
                 </button>
 
@@ -76,7 +80,7 @@
         </div>
 
         <div class="footer">
-            <p>© 2024 Mon espace santé. Tous droits réservés.</p>
+            <p>© 2026 Mon coach santé. Tous droits réservés.</p>
         </div>
 
     </div>
